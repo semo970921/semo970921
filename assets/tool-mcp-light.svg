@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="270" viewBox="0 0 404 270" role="img" aria-label="Model Context Protocol (MCP) — Context &amp; Tool Integration: 외부 도구 및 데이터 연결, 기술 문서 기반 컨텍스트 확보, 브라우저 기반 기능 검증, 데이터베이스 및 이슈 트래커 연동">
+<title>Model Context Protocol (MCP) — Context &amp; Tool Integration: 외부 도구 및 데이터 연결, 기술 문서 기반 컨텍스트 확보, 브라우저 기반 기능 검증, 데이터베이스 및 이슈 트래커 연동</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<rect x="3.5" y="3.5" width="397" height="263" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g transform="translate(25 25) scale(1)" fill="none" stroke="#0b6f96" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="19" r="2.2"/><circle cx="19" cy="19" r="2.2"/><path d="M12 7.2V12M5 16.8V12h14v4.8"/></g>
+<text x="25" y="82" font-size="19" font-weight="600" fill="#1f2328">Model Context Protocol (MCP)</text>
+<text x="25" y="106" font-size="14" font-weight="400" fill="#59636e">Context &amp; Tool Integration</text>
+<circle cx="28" cy="133" r="2.2" fill="#0b6f96"/><text x="41" y="138" font-size="14" font-weight="400" fill="#31373d">외부 도구 및 데이터 연결</text>
+<circle cx="28" cy="158" r="2.2" fill="#0b6f96"/><text x="41" y="163" font-size="14" font-weight="400" fill="#31373d">기술 문서 기반 컨텍스트 확보</text>
+<circle cx="28" cy="183" r="2.2" fill="#0b6f96"/><text x="41" y="188" font-size="14" font-weight="400" fill="#31373d">브라우저 기반 기능 검증</text>
+<circle cx="28" cy="208" r="2.2" fill="#0b6f96"/><text x="41" y="213" font-size="14" font-weight="400" fill="#31373d">데이터베이스 및 이슈 트래커 연동</text>
+</svg>

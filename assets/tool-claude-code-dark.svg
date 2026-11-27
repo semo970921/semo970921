@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="295" viewBox="0 0 404 295" role="img" aria-label="Claude Code — Primary Development Agent: 코드베이스 및 시스템 아키텍처 분석, 요구사항 기반 개발 계획 수립, 기능 구현 및 리팩토링, 테스트 코드 작성 및 오류 수정, 서브에이전트 기반 작업 분리, 개발 지침 및 컨텍스트 관리">
+<title>Claude Code — Primary Development Agent: 코드베이스 및 시스템 아키텍처 분석, 요구사항 기반 개발 계획 수립, 기능 구현 및 리팩토링, 테스트 코드 작성 및 오류 수정, 서브에이전트 기반 작업 분리, 개발 지침 및 컨텍스트 관리</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<rect x="3.5" y="3.5" width="397" height="288" rx="10" fill="#151b23" stroke="#2b323c"/>
+<g transform="translate(25 25) scale(1)" fill="none" stroke="#e08a6a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="m7.5 9 3 3-3 3M12.5 15h4"/></g>
+<text x="25" y="82" font-size="19" font-weight="600" fill="#e6edf3">Claude Code</text>
+<text x="25" y="106" font-size="14" font-weight="400" fill="#9198a1">Primary Development Agent</text>
+<circle cx="28" cy="133" r="2.2" fill="#e08a6a"/><text x="41" y="138" font-size="14" font-weight="400" fill="#c9d1d9">코드베이스 및 시스템 아키텍처 분석</text>
+<circle cx="28" cy="158" r="2.2" fill="#e08a6a"/><text x="41" y="163" font-size="14" font-weight="400" fill="#c9d1d9">요구사항 기반 개발 계획 수립</text>
+<circle cx="28" cy="183" r="2.2" fill="#e08a6a"/><text x="41" y="188" font-size="14" font-weight="400" fill="#c9d1d9">기능 구현 및 리팩토링</text>
+<circle cx="28" cy="208" r="2.2" fill="#e08a6a"/><text x="41" y="213" font-size="14" font-weight="400" fill="#c9d1d9">테스트 코드 작성 및 오류 수정</text>
+<circle cx="28" cy="233" r="2.2" fill="#e08a6a"/><text x="41" y="238" font-size="14" font-weight="400" fill="#c9d1d9">서브에이전트 기반 작업 분리</text>
+<circle cx="28" cy="258" r="2.2" fill="#e08a6a"/><text x="41" y="263" font-size="14" font-weight="400" fill="#c9d1d9">개발 지침 및 컨텍스트 관리</text>
+</svg>

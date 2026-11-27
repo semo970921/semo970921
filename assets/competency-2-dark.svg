@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="188" viewBox="0 0 404 188" role="img" aria-label="02. AI-Native Development Environment — 개발 지침, 서브에이전트, Hooks, MCP 및 권한 설정을 활용하여 일관되고 효율적인 에이전트 개발 환경을 구성합니다.">
+<title>02. AI-Native Development Environment — 개발 지침, 서브에이전트, Hooks, MCP 및 권한 설정을 활용하여 일관되고 효율적인 에이전트 개발 환경을 구성합니다.</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<rect x="3.5" y="3.5" width="397" height="181" rx="10" fill="#121a2b" stroke="#26334d"/>
+<g transform="translate(25 25) scale(1)" fill="none" stroke="#79a8f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18.63 9.20L21.41 10.09L21.41 13.91L18.63 14.80L18.67 14.71L20.00 17.30L17.30 20.00L14.71 18.67L14.80 18.63L13.91 21.41L10.09 21.41L9.20 18.63L9.29 18.67L6.70 20.00L4.00 17.30L5.33 14.71L5.37 14.80L2.59 13.91L2.59 10.09L5.37 9.20L5.33 9.29L4.00 6.70L6.70 4.00L9.29 5.33L9.20 5.37L10.09 2.59L13.91 2.59L14.80 5.37L14.71 5.33L17.30 4.00L20.00 6.70L18.67 9.29Z"/><circle cx="12" cy="12" r="3"/></g>
+<text x="379" y="42" font-size="13" font-weight="400" fill="#7d8590" text-anchor="end" class="m">02</text>
+<text x="25" y="80" font-size="17" font-weight="600" fill="#e6edf3">AI-Native Development Environment</text>
+<text x="25" y="110" font-size="14" font-weight="400" fill="#c9d1d9">개발 지침, 서브에이전트, Hooks, MCP 및 권한 설정을</text>
+<text x="25" y="133" font-size="14" font-weight="400" fill="#c9d1d9">활용하여 일관되고 효율적인 에이전트 개발 환경을</text>
+<text x="25" y="156" font-size="14" font-weight="400" fill="#c9d1d9">구성합니다.</text>
+</svg>
