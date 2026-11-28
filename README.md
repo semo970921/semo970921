@@ -1,4 +1,4 @@
-<p align="center"><a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Agentic Coding Developer & AI Engineer — AI-Native Software Development"></picture></a></p>
+<p align="center"><a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Agentic Coding Developer — AI-Native Software Development. Build with AI. Develop with Purpose."></picture></a></p>
 
 <p align="center">AI 코딩 에이전트를 활용하여 소프트웨어를 설계하고 구현하며, 검증과 자동화를 통해 완성도를 높입니다.</p>
 
@@ -12,7 +12,7 @@
 
 AI 코딩 에이전트를 활용하여 소프트웨어를 설계하고 개발하는 Agentic Coding Developer입니다.
 
-Claude Code와 Codex를 중심으로 요구사항 분석, 시스템 아키텍처 설계, 기능 구현, 코드 리뷰 및 테스트까지 소프트웨어 개발 전반에 AI를 활용합니다.
+요구사항과 작업 컨텍스트를 설계하고, 구현 에이전트와 독립 검토 에이전트의 역할을 나누어 요구사항 분석, 시스템 아키텍처 설계, 기능 구현, 코드 리뷰 및 테스트까지 소프트웨어 개발 전반에 AI를 활용합니다.
 
 TypeScript 및 Python 기반의 풀스택 개발부터 API 설계, 데이터베이스 연동, 실시간 데이터 처리, LLM 기반 기능 구현까지 다양한 개발 경험을 쌓고 있습니다.
 
@@ -27,8 +27,8 @@ TypeScript 및 Python 기반의 풀스택 개발부터 API 설계, 데이터베�
 AI 개발 도구를 개별적으로 사용하는 것을 넘어, 각 도구의 역할을 구분하고 하나의 개발 환경으로 구성합니다.
 
 <p>
-<a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-claude-code-dark.svg"><img src="assets/tool-claude-code-light.svg" alt="Claude Code — Primary Development Agent"></picture></a>
-<a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-codex-dark.svg"><img src="assets/tool-codex-light.svg" alt="OpenAI Codex — Independent Review Agent"></picture></a>
+<a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-claude-code-dark.svg"><img src="assets/tool-claude-code-light.svg" alt="Implementation Agent — Claude Code"></picture></a>
+<a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-codex-dark.svg"><img src="assets/tool-codex-light.svg" alt="Independent Review Agent — OpenAI Codex"></picture></a>
 <a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-mcp-dark.svg"><img src="assets/tool-mcp-light.svg" alt="Model Context Protocol (MCP) — Context & Tool Integration"></picture></a>
 <a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tool-harness-dark.svg"><img src="assets/tool-harness-light.svg" alt="Agentic Development Environment — Workflow & Harness Engineering"></picture></a>
 </p>
@@ -39,7 +39,7 @@ AI 개발 도구를 개별적으로 사용하는 것을 넘어, 각 도구의 �
 
 실제 소프트웨어 개발 및 기술 활용 경험을 기반으로 구성합니다.
 
-<p><a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Technology Stack — TypeScript, JavaScript, Python, SQL, React, Next.js, Tailwind CSS, Vite, Node.js, Fastify, FastAPI, PostgreSQL, Prisma, Drizzle ORM, Supabase, Redis, BullMQ, OpenSearch, Vercel AI SDK, Vitest, Jest, Playwright, GitHub Actions, Docker, Vercel"></picture></a></p>
+<p><a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Technology Stack — TypeScript, JavaScript, Python, SQL, React, Next.js, Tailwind CSS, Vite, Node.js, Fastify, PostgreSQL, Prisma, Drizzle ORM, Supabase, Redis, BullMQ, OpenSearch, Vercel AI SDK, Vitest, Jest, Playwright, GitHub Actions, Docker, Vercel"></picture></a></p>
 
 ---
 
@@ -47,7 +47,7 @@ AI 개발 도구를 개별적으로 사용하는 것을 넘어, 각 도구의 �
 
 <p>
 <a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/competency-1-dark.svg"><img src="assets/competency-1-light.svg" alt="01. Agentic Software Development"></picture></a>
-<a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/competency-2-dark.svg"><img src="assets/competency-2-light.svg" alt="02. AI-Native Development Environment"></picture></a>
+<a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/competency-2-dark.svg"><img src="assets/competency-2-light.svg" alt="02. Prompt & Context Engineering"></picture></a>
 <a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/competency-3-dark.svg"><img src="assets/competency-3-light.svg" alt="03. Full-Stack Development"></picture></a>
 <a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/competency-4-dark.svg"><img src="assets/competency-4-light.svg" alt="04. LLM Application Engineering"></picture></a>
 <a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/competency-5-dark.svg"><img src="assets/competency-5-light.svg" alt="05. System Integration & Automation"></picture></a>
@@ -98,6 +98,6 @@ AI를 활용한 소프트웨어 개발 방식과 에이전트 기반 개발 환�
 
 ---
 
-<p align="center"><b>AI-Native Engineering</b><br>
+<p align="center"><b>Build with AI. Develop with Purpose.</b><br>
 <sub>Design · Build · Verify · Iterate</sub><br>
-<sub>AI와 함께 개발하고, 엔지니어링 원칙으로 완성합니다.</sub></p>
+<sub>AI와 함께 만들고, 개발 원칙으로 완성합니다.</sub></p>
