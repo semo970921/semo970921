@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="288" viewBox="0 0 840 288" role="img" aria-label="Development Focus — Product &amp; System Design: 문제 발굴, 요구사항 정의, 제품 기획과 시스템 설계; Software Development: 프론트엔드 · BFF · 백엔드 API와 데이터 처리; Agentic Coding: AI 코딩 에이전트와 함께하는 구현, 작업 컨텍스트 설계; AI Application Development: LLM 기반 기능, 도구 호출과 서버 측 권한 검사; Workflow Automation: 업무 · 개발 절차 자동화, 오픈소스 조사와 맞춤 적용; Quality Engineering: 코드 검토, 회귀 테스트, 실제 동작과 데이터 검증">
+<title>Development Focus — Product &amp; System Design: 문제 발굴, 요구사항 정의, 제품 기획과 시스템 설계; Software Development: 프론트엔드 · BFF · 백엔드 API와 데이터 처리; Agentic Coding: AI 코딩 에이전트와 함께하는 구현, 작업 컨텍스트 설계; AI Application Development: LLM 기반 기능, 도구 호출과 서버 측 권한 검사; Workflow Automation: 업무 · 개발 절차 자동화, 오픈소스 조사와 맞춤 적용; Quality Engineering: 코드 검토, 회귀 테스트, 실제 동작과 데이터 검증</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<text x="0" y="16" font-size="12" font-weight="600" fill="#7d8590" letter-spacing="2">DEVELOPMENT FOCUS</text>
+<rect x="0" y="34" width="196" height="30" rx="6" fill="#1a2742"/>
+<text x="13" y="54" font-size="14" font-weight="500" fill="#8ab4f8">Product &amp; System Design</text>
+<text x="250" y="54" font-size="15" font-weight="400" fill="#c9d1d9">문제 발굴, 요구사항 정의, 제품 기획과 시스템 설계</text>
+<rect x="0" y="78" width="178" height="30" rx="6" fill="#1a2742"/>
+<text x="13" y="98" font-size="14" font-weight="500" fill="#8ab4f8">Software Development</text>
+<text x="250" y="98" font-size="15" font-weight="400" fill="#c9d1d9">프론트엔드 · BFF · 백엔드 API와 데이터 처리</text>
+<rect x="0" y="122" width="126" height="30" rx="6" fill="#1a2742"/>
+<text x="13" y="142" font-size="14" font-weight="500" fill="#8ab4f8">Agentic Coding</text>
+<text x="250" y="142" font-size="15" font-weight="400" fill="#c9d1d9">AI 코딩 에이전트와 함께하는 구현, 작업 컨텍스트 설계</text>
+<rect x="0" y="166" width="208" height="30" rx="6" fill="#1a2742"/>
+<text x="13" y="186" font-size="14" font-weight="500" fill="#8ab4f8">AI Application Development</text>
+<text x="250" y="186" font-size="15" font-weight="400" fill="#c9d1d9">LLM 기반 기능, 도구 호출과 서버 측 권한 검사</text>
+<rect x="0" y="210" width="168" height="30" rx="6" fill="#1a2742"/>
+<text x="13" y="230" font-size="14" font-weight="500" fill="#8ab4f8">Workflow Automation</text>
+<text x="250" y="230" font-size="15" font-weight="400" fill="#c9d1d9">업무 · 개발 절차 자동화, 오픈소스 조사와 맞춤 적용</text>
+<rect x="0" y="254" width="154" height="30" rx="6" fill="#1a2742"/>
+<text x="13" y="274" font-size="14" font-weight="500" fill="#8ab4f8">Quality Engineering</text>
+<text x="250" y="274" font-size="15" font-weight="400" fill="#c9d1d9">코드 검토, 회귀 테스트, 실제 동작과 데이터 검증</text>
+</svg>

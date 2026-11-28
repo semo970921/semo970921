@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="295" viewBox="0 0 404 295" role="img" aria-label="Context &amp; Workflow Management — Guidelines · Permissions · Tools: 프로젝트별 개발 지침과 작업 메모, 지시서 · 상태 파일로 작업 컨텍스트 전달, 구현 세션과 검증 세션의 역할 분리, 재사용 작업 스킬 · 검증용 서브에이전트, MCP로 문서 · 브라우저 · DB · 이슈 트래커 연결, Hooks · 권한 설정으로 실행 범위 제한">
+<title>Context &amp; Workflow Management — Guidelines · Permissions · Tools: 프로젝트별 개발 지침과 작업 메모, 지시서 · 상태 파일로 작업 컨텍스트 전달, 구현 세션과 검증 세션의 역할 분리, 재사용 작업 스킬 · 검증용 서브에이전트, MCP로 문서 · 브라우저 · DB · 이슈 트래커 연결, Hooks · 권한 설정으로 실행 범위 제한</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<rect x="3.5" y="3.5" width="397" height="288" rx="10" fill="#151b23" stroke="#2b323c"/>
+<g transform="translate(25 25) scale(1)" fill="none" stroke="#7ee2a8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/><path d="M7 11v4a2 2 0 0 0 2 2h4"/></g>
+<text x="25" y="82" font-size="19" font-weight="600" fill="#e6edf3">Context &amp; Workflow Management</text>
+<text x="25" y="106" font-size="14" font-weight="400" fill="#9198a1">Guidelines · Permissions · Tools</text>
+<circle cx="28" cy="133" r="2.2" fill="#7ee2a8"/><text x="41" y="138" font-size="14" font-weight="400" fill="#c9d1d9">프로젝트별 개발 지침과 작업 메모</text>
+<circle cx="28" cy="158" r="2.2" fill="#7ee2a8"/><text x="41" y="163" font-size="14" font-weight="400" fill="#c9d1d9">지시서 · 상태 파일로 작업 컨텍스트 전달</text>
+<circle cx="28" cy="183" r="2.2" fill="#7ee2a8"/><text x="41" y="188" font-size="14" font-weight="400" fill="#c9d1d9">구현 세션과 검증 세션의 역할 분리</text>
+<circle cx="28" cy="208" r="2.2" fill="#7ee2a8"/><text x="41" y="213" font-size="14" font-weight="400" fill="#c9d1d9">재사용 작업 스킬 · 검증용 서브에이전트</text>
+<circle cx="28" cy="233" r="2.2" fill="#7ee2a8"/><text x="41" y="238" font-size="14" font-weight="400" fill="#c9d1d9">MCP로 문서 · 브라우저 · DB · 이슈 트래커 연결</text>
+<circle cx="28" cy="258" r="2.2" fill="#7ee2a8"/><text x="41" y="263" font-size="14" font-weight="400" fill="#c9d1d9">Hooks · 권한 설정으로 실행 범위 제한</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="572" viewBox="0 0 840 572" role="img" aria-label="Agentic Development Workflow — 01 Problem Discovery(문제 발굴 · 정의, Developer-led) → 02 Requirements &amp; Criteria(요구사항 · 완료 기준, Developer-led + Code &amp; Tests) → 03 Analysis &amp; System Design(기술 분석 · 시스템 설계, Developer-led + AI Collaboration) → 04 Implementation Planning(구현 계획 · 작업 설계, Developer-led + AI Collaboration) → 05 AI-assisted Implementation(기능 구현 · 테스트, AI Collaboration + Developer-led · Code &amp; Tests) → 06 Code Review(코드 검토 · 독립 검증, Developer-led + AI Collaboration) → 07 Testing &amp; Validation(실제 동작 · 데이터 검증, Code &amp; Tests + Developer-led) → 08 Debugging &amp; Improvement(오류 분석 · 기능 개선, Developer-led + AI Collaboration) → 09 Regression &amp; Documentation(회귀 테스트 · 문서화, Code &amp; Tests + Developer-led). 09 단계에서 남긴 회귀 테스트와 개발 지침은 다음 작업의 01 단계에 반영합니다.">
+<title>Agentic Development Workflow — 01 Problem Discovery(문제 발굴 · 정의, Developer-led) → 02 Requirements &amp; Criteria(요구사항 · 완료 기준, Developer-led + Code &amp; Tests) → 03 Analysis &amp; System Design(기술 분석 · 시스템 설계, Developer-led + AI Collaboration) → 04 Implementation Planning(구현 계획 · 작업 설계, Developer-led + AI Collaboration) → 05 AI-assisted Implementation(기능 구현 · 테스트, AI Collaboration + Developer-led · Code &amp; Tests) → 06 Code Review(코드 검토 · 독립 검증, Developer-led + AI Collaboration) → 07 Testing &amp; Validation(실제 동작 · 데이터 검증, Code &amp; Tests + Developer-led) → 08 Debugging &amp; Improvement(오류 분석 · 기능 개선, Developer-led + AI Collaboration) → 09 Regression &amp; Documentation(회귀 테스트 · 문서화, Code &amp; Tests + Developer-led). 09 단계에서 남긴 회귀 테스트와 개발 지침은 다음 작업의 01 단계에 반영합니다.</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0 1L10 5L0 9z" fill="#8c959f"/></marker>
+<marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0 1L10 5L0 9z" fill="#9aa4b0"/></marker>
+</defs>
+<text x="14" y="32" font-size="12.5" font-weight="600" fill="#6e7781" letter-spacing="0.5">정의와 설계 · 01–03</text>
+<text x="14" y="214" font-size="12.5" font-weight="600" fill="#6e7781" letter-spacing="0.5">구현과 검토 · 04–06</text>
+<text x="14" y="396" font-size="12.5" font-weight="600" fill="#6e7781" letter-spacing="0.5">검증과 개선 · 07–09</text>
+<rect x="14" y="44" width="236" height="112" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.4"/>
+<text x="30" y="70" font-size="13" font-weight="400" fill="#0b6f96" class="m">01</text>
+<text x="30" y="96" font-size="15" font-weight="600" fill="#1f2328">Problem Discovery</text>
+<text x="30" y="118" font-size="13.5" font-weight="400" fill="#59636e">문제 발굴 · 정의</text>
+<circle cx="34.5" cy="137" r="4.5" fill="#0969da"/><text x="45" y="141" font-size="11" font-weight="600" fill="#0969da" letter-spacing="1">DEVELOPER-LED</text>
+<line x1="253" y1="100" x2="298" y2="100" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="302" y="44" width="236" height="112" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.4"/>
+<text x="318" y="70" font-size="13" font-weight="400" fill="#0b6f96" class="m">02</text>
+<text x="318" y="96" font-size="15" font-weight="600" fill="#1f2328">Requirements &amp; Criteria</text>
+<text x="318" y="118" font-size="13.5" font-weight="400" fill="#59636e">요구사항 · 완료 기준</text>
+<circle cx="322.5" cy="137" r="4.5" fill="#0969da"/><text x="333" y="141" font-size="11" font-weight="600" fill="#0969da" letter-spacing="1">DEVELOPER-LED</text><text x="447.72" y="141" font-size="12" font-weight="400" fill="#59636e">+</text><rect x="460.72" y="132.5" width="9" height="9" rx="1.5" fill="#1a7f37"/>
+<line x1="541" y1="100" x2="586" y2="100" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="590" y="44" width="236" height="112" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.4"/>
+<text x="606" y="70" font-size="13" font-weight="400" fill="#0b6f96" class="m">03</text>
+<text x="606" y="96" font-size="15" font-weight="600" fill="#1f2328">Analysis &amp; System Design</text>
+<text x="606" y="118" font-size="13.5" font-weight="400" fill="#59636e">기술 분석 · 시스템 설계</text>
+<circle cx="610.5" cy="137" r="4.5" fill="#0969da"/><text x="621" y="141" font-size="11" font-weight="600" fill="#0969da" letter-spacing="1">DEVELOPER-LED</text><text x="735.72" y="141" font-size="12" font-weight="400" fill="#59636e">+</text><path d="M753.22 131.5L758.72 137L753.22 142.5L747.72 137Z" fill="#8250df"/>
+<rect x="14" y="226" width="236" height="112" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.4"/>
+<text x="30" y="252" font-size="13" font-weight="400" fill="#0b6f96" class="m">04</text>
+<text x="30" y="278" font-size="15" font-weight="600" fill="#1f2328">Implementation Planning</text>
+<text x="30" y="300" font-size="13.5" font-weight="400" fill="#59636e">구현 계획 · 작업 설계</text>
+<circle cx="34.5" cy="319" r="4.5" fill="#0969da"/><text x="45" y="323" font-size="11" font-weight="600" fill="#0969da" letter-spacing="1">DEVELOPER-LED</text><text x="159.72" y="323" font-size="12" font-weight="400" fill="#59636e">+</text><path d="M177.22 313.5L182.72 319L177.22 324.5L171.72 319Z" fill="#8250df"/>
+<line x1="253" y1="282" x2="298" y2="282" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="302" y="226" width="236" height="112" rx="10" fill="#f6f8fa" stroke="#8250df" stroke-width="1.8"/>
+<text x="318" y="252" font-size="13" font-weight="400" fill="#0b6f96" class="m">05</text>
+<text x="318" y="278" font-size="15" font-weight="600" fill="#1f2328">AI-assisted Implementation</text>
+<text x="318" y="300" font-size="13.5" font-weight="400" fill="#59636e">기능 구현 · 테스트</text>
+<path d="M322.5 313.5L328 319L322.5 324.5L317 319Z" fill="#8250df"/><text x="333" y="323" font-size="11" font-weight="600" fill="#8250df" letter-spacing="1">AI COLLABORATION</text><text x="464.14" y="323" font-size="12" font-weight="400" fill="#59636e">+</text><circle cx="481.64" cy="319" r="4.5" fill="#0969da"/><rect x="493.14" y="314.5" width="9" height="9" rx="1.5" fill="#1a7f37"/>
+<line x1="541" y1="282" x2="586" y2="282" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="590" y="226" width="236" height="112" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.4"/>
+<text x="606" y="252" font-size="13" font-weight="400" fill="#0b6f96" class="m">06</text>
+<text x="606" y="278" font-size="15" font-weight="600" fill="#1f2328">Code Review</text>
+<text x="606" y="300" font-size="13.5" font-weight="400" fill="#59636e">코드 검토 · 독립 검증</text>
+<circle cx="610.5" cy="319" r="4.5" fill="#0969da"/><text x="621" y="323" font-size="11" font-weight="600" fill="#0969da" letter-spacing="1">DEVELOPER-LED</text><text x="735.72" y="323" font-size="12" font-weight="400" fill="#59636e">+</text><path d="M753.22 313.5L758.72 319L753.22 324.5L747.72 319Z" fill="#8250df"/>
+<rect x="14" y="408" width="236" height="112" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.4"/>
+<text x="30" y="434" font-size="13" font-weight="400" fill="#0b6f96" class="m">07</text>
+<text x="30" y="460" font-size="15" font-weight="600" fill="#1f2328">Testing &amp; Validation</text>
+<text x="30" y="482" font-size="13.5" font-weight="400" fill="#59636e">실제 동작 · 데이터 검증</text>
+<rect x="30" y="496.5" width="9" height="9" rx="1.5" fill="#1a7f37"/><text x="45" y="505" font-size="11" font-weight="600" fill="#1a7f37" letter-spacing="1">CODE &amp; TESTS</text><text x="146.07" y="505" font-size="12" font-weight="400" fill="#59636e">+</text><circle cx="163.57" cy="501" r="4.5" fill="#0969da"/>
+<line x1="253" y1="464" x2="298" y2="464" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="302" y="408" width="236" height="112" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.4"/>
+<text x="318" y="434" font-size="13" font-weight="400" fill="#0b6f96" class="m">08</text>
+<text x="318" y="460" font-size="15" font-weight="600" fill="#1f2328">Debugging &amp; Improvement</text>
+<text x="318" y="482" font-size="13.5" font-weight="400" fill="#59636e">오류 분석 · 기능 개선</text>
+<circle cx="322.5" cy="501" r="4.5" fill="#0969da"/><text x="333" y="505" font-size="11" font-weight="600" fill="#0969da" letter-spacing="1">DEVELOPER-LED</text><text x="447.72" y="505" font-size="12" font-weight="400" fill="#59636e">+</text><path d="M465.22 495.5L470.72 501L465.22 506.5L459.72 501Z" fill="#8250df"/>
+<line x1="541" y1="464" x2="586" y2="464" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="590" y="408" width="236" height="112" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.4"/>
+<text x="606" y="434" font-size="13" font-weight="400" fill="#0b6f96" class="m">09</text>
+<text x="606" y="460" font-size="15" font-weight="600" fill="#1f2328">Regression &amp; Documentation</text>
+<text x="606" y="482" font-size="13.5" font-weight="400" fill="#59636e">회귀 테스트 · 문서화</text>
+<rect x="606" y="496.5" width="9" height="9" rx="1.5" fill="#1a7f37"/><text x="621" y="505" font-size="11" font-weight="600" fill="#1a7f37" letter-spacing="1">CODE &amp; TESTS</text><text x="722.0699999999999" y="505" font-size="12" font-weight="400" fill="#59636e">+</text><circle cx="739.5699999999999" cy="501" r="4.5" fill="#0969da"/>
+<path d="M708 156V174H191V222" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M708 338V356H191V404" fill="none" stroke="#8c959f" stroke-width="1.6" marker-end="url(#ah)"/>
+<path d="M708 520V542H832V14H191V40" fill="none" stroke="#9aa4b0" stroke-width="1.6" stroke-dasharray="7 6" marker-end="url(#ah2)"/>
+<text x="826" y="562" font-size="12.5" font-weight="400" fill="#59636e" text-anchor="end">다음 작업에 반영</text>
+</svg>

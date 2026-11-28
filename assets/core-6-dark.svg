@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="188" viewBox="0 0 404 188" role="img" aria-label="06. Quality Engineering — 변경 내용을 검토하고, 수정 전 코드에서 실패하는 회귀 테스트와 브라우저 실측 · 데이터 대조로 실제 동작을 검증합니다.">
+<title>06. Quality Engineering — 변경 내용을 검토하고, 수정 전 코드에서 실패하는 회귀 테스트와 브라우저 실측 · 데이터 대조로 실제 동작을 검증합니다.</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<rect x="3.5" y="3.5" width="397" height="181" rx="10" fill="#121a2b" stroke="#26334d"/>
+<g transform="translate(25 25) scale(1)" fill="none" stroke="#79a8f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.4-3.1 8-7.5 9.5-4.4-1.5-7.5-5.1-7.5-9.5V6z"/><path d="m8.8 12.2 2.2 2.2 4.2-4.4"/></g>
+<text x="379" y="42" font-size="13" font-weight="400" fill="#7d8590" text-anchor="end" class="m">06</text>
+<text x="25" y="80" font-size="17" font-weight="600" fill="#e6edf3">Quality Engineering</text>
+<text x="25" y="110" font-size="14" font-weight="400" fill="#c9d1d9">변경 내용을 검토하고, 수정 전 코드에서 실패하는 회귀</text>
+<text x="25" y="133" font-size="14" font-weight="400" fill="#c9d1d9">테스트와 브라우저 실측 · 데이터 대조로 실제 동작을</text>
+<text x="25" y="156" font-size="14" font-weight="400" fill="#c9d1d9">검증합니다.</text>
+</svg>

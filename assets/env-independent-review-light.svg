@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="295" viewBox="0 0 404 295" role="img" aria-label="Independent Review — Cross-check on Demand: 설계 · 코드 교차 검토, 변경 내용과 기술 대안 분석, 테스트 · QA 결과 대조, 읽기 전용으로 실행, 틀리면 비용이 큰 판정에서만 건별로 사용">
+<title>Independent Review — Cross-check on Demand: 설계 · 코드 교차 검토, 변경 내용과 기술 대안 분석, 테스트 · QA 결과 대조, 읽기 전용으로 실행, 틀리면 비용이 큰 판정에서만 건별로 사용</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<rect x="3.5" y="3.5" width="397" height="288" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
+<g transform="translate(25 25) scale(1)" fill="none" stroke="#0b6f96" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.5-4.5"/></g>
+<text x="25" y="82" font-size="19" font-weight="600" fill="#1f2328">Independent Review</text>
+<text x="25" y="106" font-size="14" font-weight="400" fill="#59636e">Cross-check on Demand</text>
+<circle cx="28" cy="133" r="2.2" fill="#0b6f96"/><text x="41" y="138" font-size="14" font-weight="400" fill="#31373d">설계 · 코드 교차 검토</text>
+<circle cx="28" cy="158" r="2.2" fill="#0b6f96"/><text x="41" y="163" font-size="14" font-weight="400" fill="#31373d">변경 내용과 기술 대안 분석</text>
+<circle cx="28" cy="183" r="2.2" fill="#0b6f96"/><text x="41" y="188" font-size="14" font-weight="400" fill="#31373d">테스트 · QA 결과 대조</text>
+<circle cx="28" cy="208" r="2.2" fill="#0b6f96"/><text x="41" y="213" font-size="14" font-weight="400" fill="#31373d">읽기 전용으로 실행</text>
+<circle cx="28" cy="233" r="2.2" fill="#0b6f96"/><text x="41" y="238" font-size="14" font-weight="400" fill="#31373d">틀리면 비용이 큰 판정에서만 건별로 사용</text>
+</svg>
