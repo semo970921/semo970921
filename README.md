@@ -1,4 +1,4 @@
-<p align="center"><a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Agentic Coding Developer — AI-Native Software Development. Build with AI. Develop with Purpose."></picture></a></p>
+<p align="center"><a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Agentic Coding Developer — AI-Native Software Development. Build with AI. Develop with Purpose."></picture></a></p>
 
 <p align="center">AI 코딩 에이전트를 활용하여 소프트웨어를 설계하고 구현하며, 검증과 자동화를 통해 완성도를 높입니다.</p>
 
