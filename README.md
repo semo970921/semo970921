@@ -42,11 +42,11 @@
 
 ### Technology Stack
 
-업무와 개인 프로젝트에서 사용한 기술입니다. (설계)는 구조 설계까지 진행한 항목입니다.
+업무 및 개인 프로젝트의 개발과 시스템 설계에 활용한 기술입니다.
 
 <p>
 <a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-col-1-dark.svg"><img src="assets/tech-stack-col-1-light.svg" alt="Technology Stack — Languages: TypeScript, JavaScript, Python, SQL; Frontend & BFF: React, Next.js, Tailwind CSS, Vite, BFF; Backend & Data: Node.js, Fastify, PostgreSQL, OpenSearch, Prisma, Drizzle ORM, Supabase; System Integration & Messaging: REST API, SSE, WebSocket, Webhook, Redis, BullMQ"></picture></a>
-<a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-col-2-dark.svg"><img src="assets/tech-stack-col-2-light.svg" alt="Technology Stack — AI Application & System Design: LLM, Azure OpenAI, Vercel AI SDK, Tool Calling, Prompt Engineering, Human-in-the-loop, RAG(설계), LLM Orchestration(설계); Automation & Testing: Agent Skills, Playwright, Vitest, Jest, axe-core, LLM Regression Testing, Mock Upstream API; DevOps & Collaboration: Git, GitHub Actions, Docker, Vercel"></picture></a>
+<a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-col-2-rev2-dark.svg"><img src="assets/tech-stack-col-2-rev2-light.svg" alt="Technology Stack — AI Application & System Design: LLM, Azure OpenAI, Vercel AI SDK, Tool Calling, RAG, LLM Orchestration, Prompt Engineering, Human-in-the-loop; Automation & Testing: Agent Skills, Playwright, Vitest, Jest, axe-core, LLM Regression Testing, Mock Upstream API; DevOps & Collaboration: Git, GitHub Actions, Docker, Vercel"></picture></a>
 </p>
 
 ---

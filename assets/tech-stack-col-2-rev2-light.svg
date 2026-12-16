@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="266" viewBox="0 0 404 266" role="img" aria-label="Technology Stack — AI Application &amp; System Design: LLM, Azure OpenAI, Vercel AI SDK, Tool Calling, RAG, LLM Orchestration, Prompt Engineering, Human-in-the-loop; Automation &amp; Testing: Agent Skills, Playwright, Vitest, Jest, axe-core, LLM Regression Testing, Mock Upstream API; DevOps &amp; Collaboration: Git, GitHub Actions, Docker, Vercel">
+<title>Technology Stack — AI Application &amp; System Design: LLM, Azure OpenAI, Vercel AI SDK, Tool Calling, RAG, LLM Orchestration, Prompt Engineering, Human-in-the-loop; Automation &amp; Testing: Agent Skills, Playwright, Vitest, Jest, axe-core, LLM Regression Testing, Mock Upstream API; DevOps &amp; Collaboration: Git, GitHub Actions, Docker, Vercel</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<text x="4" y="15" font-size="13" font-weight="600" fill="#59636e">AI Application &amp; System Design</text>
+<text x="4" y="37" font-size="15" font-weight="400" fill="#1f2328">LLM · Azure OpenAI · Vercel AI SDK</text>
+<text x="4" y="60" font-size="15" font-weight="400" fill="#1f2328">Tool Calling · RAG · LLM Orchestration</text>
+<text x="4" y="83" font-size="15" font-weight="400" fill="#1f2328">Prompt Engineering · Human-in-the-loop</text>
+<text x="4" y="119" font-size="13" font-weight="600" fill="#59636e">Automation &amp; Testing</text>
+<text x="4" y="141" font-size="15" font-weight="400" fill="#1f2328">Agent Skills · Playwright · Vitest · Jest · axe-core</text>
+<text x="4" y="164" font-size="15" font-weight="400" fill="#1f2328">LLM Regression Testing · Mock Upstream API</text>
+<text x="4" y="200" font-size="13" font-weight="600" fill="#59636e">DevOps &amp; Collaboration</text>
+<text x="4" y="222" font-size="15" font-weight="400" fill="#1f2328">Git · GitHub Actions · Docker · Vercel</text>
+</svg>
