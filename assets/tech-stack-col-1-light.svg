@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="404" height="266" viewBox="0 0 404 266" role="img" aria-label="Technology Stack — Languages: TypeScript, JavaScript, Python, SQL; Frontend &amp; BFF: React, Next.js, Tailwind CSS, Vite, BFF; Backend &amp; Data: Node.js, Fastify, PostgreSQL, OpenSearch, Prisma, Drizzle ORM, Supabase; System Integration &amp; Messaging: REST API, SSE, WebSocket, Webhook, Redis, BullMQ">
+<title>Technology Stack — Languages: TypeScript, JavaScript, Python, SQL; Frontend &amp; BFF: React, Next.js, Tailwind CSS, Vite, BFF; Backend &amp; Data: Node.js, Fastify, PostgreSQL, OpenSearch, Prisma, Drizzle ORM, Supabase; System Integration &amp; Messaging: REST API, SSE, WebSocket, Webhook, Redis, BullMQ</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<text x="4" y="15" font-size="13" font-weight="600" fill="#59636e">Languages</text>
+<text x="4" y="37" font-size="15" font-weight="400" fill="#1f2328">TypeScript · JavaScript · Python · SQL</text>
+<text x="4" y="73" font-size="13" font-weight="600" fill="#59636e">Frontend &amp; BFF</text>
+<text x="4" y="95" font-size="15" font-weight="400" fill="#1f2328">React · Next.js · Tailwind CSS · Vite · BFF</text>
+<text x="4" y="131" font-size="13" font-weight="600" fill="#59636e">Backend &amp; Data</text>
+<text x="4" y="153" font-size="15" font-weight="400" fill="#1f2328">Node.js · Fastify · PostgreSQL · OpenSearch</text>
+<text x="4" y="176" font-size="15" font-weight="400" fill="#1f2328">Prisma · Drizzle ORM · Supabase</text>
+<text x="4" y="212" font-size="13" font-weight="600" fill="#59636e">System Integration &amp; Messaging</text>
+<text x="4" y="234" font-size="15" font-weight="400" fill="#1f2328">REST API · SSE · WebSocket · Webhook</text>
+<text x="4" y="257" font-size="15" font-weight="400" fill="#1f2328">Redis · BullMQ</text>
+</svg>

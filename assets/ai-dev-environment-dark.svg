@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="134" viewBox="0 0 840 134" role="img" aria-label="AI Development Environment — DESIGN(Developer-led): 문제 정의 · 요구사항 · 시스템 설계 → BUILD(AI Collaboration): 코드베이스 분석 · 기능 구현 · 리팩토링 → VERIFY(Independent Review &amp; Testing): 교차 검토 · 회귀 테스트 · 실제 동작 검증. 검증 결과는 다음 설계에 반영합니다(ITERATE).">
+<title>AI Development Environment — DESIGN(Developer-led): 문제 정의 · 요구사항 · 시스템 설계 → BUILD(AI Collaboration): 코드베이스 분석 · 기능 구현 · 리팩토링 → VERIFY(Independent Review &amp; Testing): 교차 검토 · 회귀 테스트 · 실제 동작 검증. 검증 결과는 다음 설계에 반영합니다(ITERATE).</title>
+<style>text{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace}</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0 1L10 5L0 9z" fill="#6e7a8c"/></marker>
+<marker id="ah2" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0 1L10 5L0 9z" fill="#5a6778"/></marker>
+</defs>
+<rect x="2.5" y="2.5" width="251" height="103" rx="10" fill="#151b23" stroke="#2b323c"/>
+<circle cx="25" cy="31" r="5" fill="#79a8f5"/>
+<text x="39" y="37" font-size="16.5" font-weight="700" fill="#79a8f5" letter-spacing="1.6">DESIGN</text>
+<text x="20" y="64" font-size="14" font-weight="600" fill="#e6edf3">Developer-led</text>
+<text x="20" y="88" font-size="13.5" font-weight="400" fill="#9198a1">문제 정의 · 요구사항 · 시스템 설계</text>
+<line x1="259" y1="54" x2="289" y2="54" stroke="#6e7a8c" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="294.5" y="2.5" width="251" height="103" rx="10" fill="#151b23" stroke="#2b323c"/>
+<path d="M317 25L323 31L317 37L311 31Z" fill="#b4a5f7"/>
+<text x="331" y="37" font-size="16.5" font-weight="700" fill="#b4a5f7" letter-spacing="1.6">BUILD</text>
+<text x="312" y="64" font-size="14" font-weight="600" fill="#e6edf3">AI Collaboration</text>
+<text x="312" y="88" font-size="13.5" font-weight="400" fill="#9198a1">코드베이스 분석 · 기능 구현 · 리팩토링</text>
+<line x1="551" y1="54" x2="581" y2="54" stroke="#6e7a8c" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="586.5" y="2.5" width="251" height="103" rx="10" fill="#151b23" stroke="#2b323c"/>
+<rect x="604" y="26" width="10" height="10" rx="1.5" fill="#7ee2a8"/>
+<text x="623" y="37" font-size="16.5" font-weight="700" fill="#7ee2a8" letter-spacing="1.6">VERIFY</text>
+<text x="604" y="64" font-size="14" font-weight="600" fill="#e6edf3">Independent Review &amp; Testing</text>
+<text x="604" y="88" font-size="13.5" font-weight="400" fill="#9198a1">교차 검토 · 회귀 테스트 · 실제 동작 검증</text>
+<path d="M712 107V124H472" fill="none" stroke="#5a6778" stroke-width="1.5" stroke-dasharray="6 5"/>
+<path d="M368 124H128V111" fill="none" stroke="#5a6778" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#ah2)"/>
+<text x="421.5" y="128" font-size="11.5" font-weight="600" fill="#7d8590" text-anchor="middle" letter-spacing="3">ITERATE</text>
+</svg>
